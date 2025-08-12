@@ -1,0 +1,198 @@
+* {
+    font-family: "Poppins", sans-serif
+}
+
+body {
+    background-image: url(../images/1.jfif);
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px  40px;
+}
+
+nav p {
+    font-size: 2.1rem;
+    font-weight: 900;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+nav div a {
+    margin-right: 30px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform:capitalize;
+    transition: 0.5s;
+}
+
+nav div a:hover {
+    color: #f50713;
+    text-shadow: 0 0 8px rgba(245, 7, 19, 0.7);
+}
+
+nav div button {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    background-color: #fff;
+    color: #000000;
+    border: #fff solid 1px;
+    transition: 0.5s;
+}
+
+nav div button:hover {
+    font-size:1.3rem ;
+    background-color: #f50713;
+    border: 1px solid #f50713;
+    color: #fff;
+}
+
+section {
+    padding: 5px  40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+section div img {
+    width: 500px;
+    height: 600px;
+}
+
+section div {
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+section div h1 {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #ffffffcb;
+    text-transform: capitalize;
+}
+
+section div p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffffcb;
+    text-transform: capitalize;
+    margin-top: 30px;
+}
+
+section div div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section div div a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem; 
+    font-weight: bold;
+    text-transform: capitalize;
+    padding: 10px 20px; 
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+    display: inline-block;
+    max-width: 180px; 
+    text-align: center;
+}
+
+section div div a:hover {
+    background-color: #b00710;
+    transform: translateY(-3px);
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+    section div img {
+        width: 350px;
+        height: auto;
+    }
+
+    section div h1 {
+        font-size: 1.5rem;
+    }
+
+    section div p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    nav p {
+        font-size: 1.8rem;
+    }
+
+    nav div a {
+        font-size: 1.2rem;
+        margin-right: 15px;
+    }
+
+    section {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    section div {
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    section div img {
+        width: 80%;
+        height: auto;
+    }
+
+    section div div {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section div div a {
+        font-size: 1.2rem;
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav div a {
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+
+    nav div button {
+        font-size: 1rem;
+    }
+
+    section div h1 {
+        font-size: 1.2rem;
+    }
+
+    section div p {
+        font-size: 0.9rem;
+    }
+
+    section div div a {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+}
